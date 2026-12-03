@@ -1,7 +1,9 @@
 use futures_channel::mpsc::channel;
 use futures_util::{SinkExt, Stream};
-use spin_sdk::sqlite::{QueryResult, RowResult, Value};
-use wit_bindgen::spawn_local;
+use spin_sdk::{
+    sqlite::{QueryResult, RowResult, Value},
+    wasip3::spawn_local,
+};
 
 type BoxedError = Box<dyn std::error::Error>;
 type Result<T> = std::result::Result<T, BoxedError>;
