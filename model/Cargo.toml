@@ -14,7 +14,7 @@ response = ["dep:base64", "dep:spin-sdk"]
 axum-core = "0.5.6"
 base64 = { version = "0.23.1", optional = true }
 bs58 = "0.5.1"
-chrono = "0.4.45"
+chrono = "0.4.46"
 serde = { version = "1.0.230", features = ["derive"] }
 serde_with = { version = "3.25.0", default-features = false, features = [
     "macros",
